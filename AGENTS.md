@@ -38,7 +38,7 @@ repository `AdguardTeam/ChangelogTools`.
 | Category | Detail |
 | --- | --- |
 | **Language / Version** | TypeScript ~5.8 (ES module, `"type": "module"`) |
-| **Runtime** | Node.js >= 20 |
+| **Runtime** | Node.js >= 22.23.5 |
 | **Package Manager** | pnpm 10.x |
 | **Build** | Rollup 4 → ESM + type declarations |
 | **Test** | vitest 4.x |
