@@ -78,7 +78,8 @@ repository `AdguardTeam/ChangelogTools`.
 │       ├── ci.yml               # CI build and test on PRs
 │       ├── mirror.yml           # Mirror to public repo on push to master
 │       ├── prepare-release.yml  # Release PR creation
-│       └── publish-release.yml  # Auto-tag + release pipeline
+│       ├── publish-release.yml  # Auto-tag + release pipeline
+│       └── cleanup-merged-branch.yml # Delete merged PR head branches (keep-list)
 ├── README.md                    # User-facing documentation
 ├── CHANGELOG.md                 # Release history
 ├── DEVELOPMENT.md               # Local development setup guide
