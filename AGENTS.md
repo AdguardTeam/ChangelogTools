@@ -39,7 +39,7 @@ repository `AdguardTeam/ChangelogTools`.
 | --- | --- |
 | **Language / Version** | TypeScript ~5.8 (ES module, `"type": "module"`) |
 | **Runtime** | Node.js >= 22.23.5 |
-| **Package Manager** | pnpm 10.x |
+| **Package Manager** | pnpm >=12.26.0 <13 |
 | **Build** | Rollup 4 → ESM + type declarations |
 | **Test** | vitest 4.x |
 | **Linter** | ESLint 8 (airbnb-base + airbnb-typescript, import, jsdoc, n, boundaries) |
@@ -64,6 +64,7 @@ repository `AdguardTeam/ChangelogTools`.
 ├── scripts/
 │   └── transform-dts.ts         # Post-build declaration transformer
 ├── package.json                 # Package manifest and scripts
+├── pnpm-workspace.yaml          # pnpm settings and build policy
 ├── rollup.config.ts             # Rollup build configuration
 ├── vitest.config.ts             # vitest test configuration
 ├── tsconfig.json                # TypeScript configuration

@@ -3,3 +3,12 @@
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - '@adguard/*'
+
+# pnpm 12 enables strictDepBuilds by default: every dependency with an
+# install script must be listed here or the install fails with
+# ERR_PNPM_IGNORED_BUILDS.
+# - esbuild: its postinstall validates or downloads the platform binary.
+# - fsevents: darwin-only optional dependency; not needed on Linux CI.
+allowBuilds:
+  esbuild: true
+  fsevents: false

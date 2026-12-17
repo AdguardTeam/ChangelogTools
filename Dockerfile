@@ -1,22 +1,22 @@
-FROM adguard/node-ssh:22.23--0 AS base
+FROM adguard/node-ssh:22.23--1 AS base
 SHELL ["/bin/bash", "-lc"]
 
-RUN npm install -g pnpm@10.7.1
+RUN npm install -g pnpm@12.26.0
 
 WORKDIR /changelog-tools
 
-ENV npm_config_store_dir=/pnpm-store
+ENV pnpm_config_store_dir=/pnpm-store
 ENV CI=true
 
 # ============================================================================
 # Stage: deps
-# Cached until package.json / pnpm-lock.yaml changes.
+# Cached until package.json / pnpm-lock.yaml / pnpm-workspace.yaml changes.
 # --ignore-scripts is required: package.json has "prepare": "node .husky/install.js"
 # which must not run inside Docker.
 # ============================================================================
 FROM base AS deps
 
-COPY package.json pnpm-lock.yaml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 
 RUN --mount=type=cache,target=/pnpm-store,id=changelog-tools-pnpm \
     pnpm install --frozen-lockfile --ignore-scripts

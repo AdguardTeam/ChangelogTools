@@ -30,7 +30,8 @@
     "CHANGELOG.md"
   ],
   "engines": {
-    "node": ">=22.23.5"
+    "node": ">=22.23.5",
+    "pnpm": ">=12.26.0 <13"
   },
   "scripts": {
     "prebuild": "rimraf dist",

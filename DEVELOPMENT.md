@@ -26,17 +26,17 @@
 ### Required Tools
 
 <!-- markdownlint-disable MD013 -->
-| Tool | Minimum Version | How to Check |
+| Tool | Required Version | How to Check |
 | --- | --- | --- |
-| **Node.js** | 22.23.5 | `node --version` |
-| **pnpm** | 10.x | `pnpm --version` |
+| **Node.js** | `>=22.23.5` | `node --version` |
+| **pnpm** | `>=12.26.0 <13` | `pnpm --version` |
 <!-- markdownlint-enable MD013 -->
 
 This project uses **pnpm** as its package manager. If you need to
 install it:
 
 ```bash
-npm install -g pnpm
+npm install -g pnpm@12.26.0
 ```
 
 ### Recommended Tools
@@ -179,6 +179,7 @@ The artifact `changelog-tools.tgz` will be in the `artifacts/` directory.
 ├── scripts/
 │   └── transform-dts.ts         # Post-build declaration transformer
 ├── package.json                 # Package manifest and scripts
+├── pnpm-workspace.yaml          # pnpm settings and build policy
 ├── rollup.config.ts             # Rollup build configuration
 ├── vitest.config.ts             # vitest test configuration
 ├── tsconfig.json                # TypeScript configuration
